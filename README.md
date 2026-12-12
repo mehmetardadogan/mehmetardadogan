@@ -1,92 +1,97 @@
+<div lang="tr" translate="no">
+
 <div align="center">
 
 <img width="100%" src="./assets/header.svg" alt="Mehmet Arda Doğan — Full-Stack Yazılım Geliştirici" />
 
-<br>
+### Full-stack Yazılım Geliştirici · ArdaCode Kurucusu
 
-**Saha operasyonlarını sade, güvenilir ve ölçeklenebilir dijital ürünlere dönüştürüyorum.**
+İşletmelerin ihtiyaçlarını web uygulamalarına, yönetim sistemlerine ve etkileşimli dijital deneyimlere dönüştürüyorum.
 
-<br>
+**[ArdaCode ↗](https://ardacode.com.tr) · [Canlı Demolar ↗](https://ardacode.com.tr/#demolar) · [Demo Platformu ↗](https://demo.ardacode.com.tr) · [LinkedIn ↗](https://www.linkedin.com/in/mehmet-arda-do%C4%9Fan-0a438743a/)**
 
-<a href="https://ardashop.site"><img width="300" src="./assets/portfolio-button.svg" alt="Portföyü Görüntüle" /></a>&nbsp;&nbsp;<a href="https://www.linkedin.com/in/mehmet-arda-do%C4%9Fan-0a438743a/"><img width="300" src="./assets/linkedin-button.svg" alt="LinkedIn Profiline Git" /></a>
-
-</div>
-
-<br>
-
-## 👋 Hakkımda
-
-Mersin merkezli bir yazılım geliştirici ve **Bilgisayar Programcılığı öğrencisiyim**. Node.js, Express, ilişkisel veritabanları, REST API'ler ve işletme süreçlerinin dijitalleştirilmesi üzerine çalışıyorum.
-
-**Mehmet Arda Studio** çatısı altında kurumsal web siteleri ve işletmeye özel yazılımlar geliştiriyor; ihtiyaç analizinden arayüz ve back-end geliştirmeye, yayına alma ve teknik desteğe kadar süreci uçtan uca yürütüyorum.
-
-<br>
-
-## 🚀 Öne Çıkan Çalışmalar
-
-<table>
-<tr>
-<td width="50%" valign="top">
-<h3>🚚 Delivera Express</h3>
-<p><strong>Kurye ve sipariş operasyon platformu</strong></p>
-<p>Restoran, yönetici ve kurye süreçlerini tek merkezde yöneten; saha operasyonlarını hızlandırmaya odaklanan özel ürün çalışması.</p>
-<p>✓ Rol bazlı yönetim deneyimleri<br>✓ Sipariş ve kurye operasyonları<br>✓ Güvenilir API entegrasyonları<br>✓ Web ve mobil kullanım</p>
-<p><code>Node.js</code> <code>Express</code> <code>PostgreSQL</code> <code>Redis</code></p>
-<p><strong>🔒 Kaynak kodu ve teknik ayrıntılar özeldir.</strong></p>
-</td>
-<td width="50%" valign="top">
-<h3>🌐 Ardashop</h3>
-<p><strong>Web tasarım ve dijital çözümler vitrini</strong></p>
-<p>Hizmetleri ve seçili çalışmaları hızlı, anlaşılır ve mobil uyumlu bir deneyimle sunan kurumsal web projesi.</p>
-<p>✓ Modern ve duyarlı arayüz<br>✓ Hız ve kullanılabilirlik<br>✓ SEO uyumlu içerik düzeni<br>✓ Canlı yayın ve bakım</p>
-<p><code>HTML5</code> <code>CSS3</code> <code>JavaScript</code> <code>SEO</code></p>
-<p><a href="https://ardashop.site"><strong>Canlı siteyi görüntüle →</strong></a></p>
-</td>
-</tr>
-</table>
-
-<br>
-
-## 🧰 Teknoloji Setim
-
-<div align="center">
-
-<img src="https://skillicons.dev/icons?i=nodejs,express,js,html,css,postgres,redis,docker,linux,nginx,git,github,postman&perline=7" alt="Node.js, Express, JavaScript, HTML, CSS, PostgreSQL, Redis, Docker, Linux, Nginx, Git, GitHub ve Postman" />
+Mersin, Türkiye · [info@ardacode.com.tr](mailto:info@ardacode.com.tr)
 
 </div>
-
-<br>
-
-| Alan | Yetkinlikler |
-|:--|:--|
-| **Back-End** | Node.js · Express.js · REST API · Authentication · Webhooks |
-| **Veri** | PostgreSQL · SQLite · Redis |
-| **Front-End** | HTML5 · CSS3 · JavaScript · Responsive Design |
-| **DevOps & Araçlar** | Git · GitHub · Docker · Linux · Nginx · Postman |
-| **Ürün Alanları** | Sipariş yönetimi · Kurye operasyonları · İşletme otomasyonu |
-
-<br>
-
-## 🎓 Eğitim
-
-### 💻 <span lang="tr">Bilgisayar Programcılığı</span>
-**Ön lisans · Devam ediyor · 2025–**
-
-### 🏥 <span lang="tr">Tıbbi Dokümantasyon ve Sekreterlik</span>
-**Anadolu Üniversitesi Açıköğretim Fakültesi · Devam ediyor · 2025–**
-
-<br>
 
 ---
 
-<div align="center">
+## Profil
 
-### Bir fikri ürüne dönüştürelim
+Mehmet Arda Doğan. Mersin merkezli bir full-stack yazılım geliştirici ve Bilgisayar Programcılığı öğrencisiyim. **ArdaCode / Mehmet Arda Studio** çatısı altında kurumsal web siteleri, e-ticaret deneyimleri ve işletmeye özel yazılımlar geliştiriyorum.
 
-Web uygulamaları, back-end sistemleri ve işletme otomasyonu projeleri için bağlantı kurabilirsiniz.
+İhtiyaç analizi, arayüz tasarımı, back-end geliştirme, API entegrasyonu ve yayına alma süreçlerinde çalışıyorum. Odaklandığım alanlar; anlaşılır kullanıcı deneyimi, sürdürülebilir kod ve günlük operasyonları kolaylaştıran sistemler.
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Profilimi%20Görüntüle-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/mehmet-arda-do%C4%9Fan-0a438743a/)
+## Deneyim ve ürün çalışmaları
 
-<sub>Mehmet Arda Doğan · Mersin, Türkiye</sub>
+### ArdaCode · Mehmet Arda Studio
+**Kurucu · Web Tasarım ve Yazılım Geliştirme**
+
+Markalara özel web siteleri ve dijital ürünler tasarlıyor, geliştiriyor ve yayına alıyorum.
+
+- Kurumsal web siteleri, e-ticaret arayüzleri ve yönetim panelleri
+- Rezervasyon, randevu, stok ve işletme otomasyonu çözümleri
+- REST API geliştirme ve üçüncü taraf sistem entegrasyonları
+- Three.js ile etkileşimli 3D sahneler ve ürün deneyimleri
+- Mobil uyumluluk, teknik SEO, performans iyileştirmeleri ve yayın sonrası destek
+
+[Stüdyoyu incele →](https://ardacode.com.tr)
+
+### Yükleriz · Lojistik ve Nakliye Platformu
+**Yazılım geliştirme çalışmaları**
+
+Yükleriz bünyesinde nakliye ve lojistik alanındaki dijital ürünler üzerinde çalışıyorum. Platformun kamuya açık web sitesi ve Android uygulaması aşağıdaki bağlantılardan incelenebilir.
+
+[Web sitesi →](https://yukleriz.com) · [Google Play →](https://play.google.com/store/apps/details?id=com.yukleriz.app)
+
+### Delivera Express · Kurye ve Sipariş Yönetimi
+**Özel ürün çalışması**
+
+Restoran, yönetici ve kurye süreçlerini bir araya getiren operasyon platformu. Rol bazlı yönetim, sipariş akışları ve API entegrasyonları üzerine çalıştığım bir ürün.
+
+**Teknolojiler:** Node.js · Express · PostgreSQL · Redis
+
+## Seçili canlı demolar
+
+ArdaCode kapsamında geliştirdiğim sektör odaklı demo çalışmalar. Her biri tasarım yaklaşımını ve kullanıcı etkileşimlerini incelemek için canlı olarak erişilebilir.
+
+| Çalışma | Odak | Canlı demo |
+|:--|:--|:--|
+| **3D Lojistik** | Kara, deniz ve hava taşımacılığını sunan gezilebilir 3D sahne | [İncele ↗](https://demo.ardacode.com.tr/lojistik-3d/) |
+| **THE WOK** | Döner masa, etkileşimli restoran menüsü ve rezervasyon deneyimi | [İncele ↗](https://demo.ardacode.com.tr/the-wok/) |
+| **The Solenne** | Etkileşimli kat planları ve rezidans keşfi | [İncele ↗](https://demo.ardacode.com.tr/solenne/) |
+| **Kozmetik** | Makyaj, cilt bakımı ve e-ticaret deneyimi | [İncele ↗](https://kozmetik.demo.ardacode.com.tr/) |
+| **İZ Parfümeri** | Butik parfüm koleksiyonu ve koku keşfi | [İncele ↗](https://demo.ardacode.com.tr/parfum/) |
+| **Otomotiv** | Araç kataloğu ve yedek parça mağazası | [İncele ↗](https://otomotiv.demo.ardacode.com.tr/) |
+| **Berber** | Online randevu ve müşteri deneyimi | [İncele ↗](https://demo.ardacode.com.tr/berber/) |
+
+[Tüm çalışmaları ArdaCode üzerinde görüntüle →](https://ardacode.com.tr/#demolar)
+
+## Teknik yetkinlikler
+
+| Alan | Teknolojiler ve çalışma konuları |
+|:--|:--|
+| **Back-end** | Node.js · Express.js · PHP / Laravel · REST API · Kimlik doğrulama · Webhook |
+| **Front-end** | JavaScript · React · HTML5 · CSS3 · Responsive tasarım |
+| **Veri** | PostgreSQL · SQLite · Redis |
+| **3D web** | Three.js · Etkileşimli sahneler |
+| **Yayın ve araçlar** | Git · GitHub · Docker · Linux · Nginx · Postman |
+| **Web kalitesi** | Teknik SEO · Schema.org · Performans optimizasyonu |
+
+## Eğitim
+
+**Bilgisayar Programcılığı**  
+Ön lisans · Devam ediyor · 2025–
+
+**Tıbbi Dokümantasyon ve Sekreterlik**  
+Anadolu Üniversitesi Açıköğretim Fakültesi · Devam ediyor · 2025–
+
+---
+
+### Birlikte çalışalım
+
+Web uygulamaları, kurumsal siteler ve işletmeye özel yazılım projeleri için iletişime geçebilirsiniz.
+
+**[ardacode.com.tr](https://ardacode.com.tr) · [info@ardacode.com.tr](mailto:info@ardacode.com.tr) · [LinkedIn](https://www.linkedin.com/in/mehmet-arda-do%C4%9Fan-0a438743a/) · [Instagram](https://www.instagram.com/mehmetardastudio/)**
 
 </div>
