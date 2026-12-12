@@ -18,13 +18,6 @@ Web ve mobil ürünler, REST API'ler ve işletme otomasyonu üzerine çalışan 
 - REST API, üçüncü taraf entegrasyonları ve mobil uyumlu arayüzler üzerinde çalışıyorum.
 - Yayına alma, performans, teknik SEO ve bakım süreçlerini yürütüyorum.
 
-### Yükleriz
-**Yazılım geliştirme çalışmaları · Lojistik ve nakliye**
-
-Nakliye ve lojistik alanındaki dijital ürünler üzerinde çalışıyorum.
-
-[Web sitesi](https://yukleriz.com) · [Google Play](https://play.google.com/store/apps/details?id=com.yukleriz.app)
-
 ## Seçili projeler
 
 ### KafaKafa
